@@ -1,18 +1,6 @@
-# Minimal reproduction for wxt-dev/wxt#2866
+# Minimal reproduction
 
-Three `wxt dev` bugs on WXT `main`, each fixed by PR #2866.
-
-## Setup
-
-```sh
-bun install && bun run dev # web-ext opens Chrome
-```
-
-To use another Chrome binary, add a git-ignored `web-ext.config.ts`:
-
-```ts
-export default { binaries: { chrome: 'C:/path/to/chrome.exe' } };
-```
+#2866
 
 ## Reproduce
 
