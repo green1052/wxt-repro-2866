@@ -2,8 +2,6 @@
 
 #2866
 
-Stop the dev server with Ctrl+C before starting the next scenario.
-
 ## Reproduce
 
 **1. The auto-import interceptor stacks up on every restart.** Save `wxt.config.ts` four times, waiting for `Started dev server` each time. `modules/interceptor-counter.ts` logs the `afterEach` interceptor count on every `config:resolved`: one line at startup and two per save, so `main` shows `1,1,2,2,3,3,4,4,5` in the terminal.
@@ -39,7 +37,7 @@ Stop the dev server with Ctrl+C before starting the next scenario.
 - `main`: the dev server exits with code 1.
 - PR: the error is logged and the server stays up. In the module case the error was logged twice in 1 of 5 runs.
 
-Then undo the trigger (fix the file, restore the config or delete the module) and save: on the PR the server recovers. A save that does not fix the cause was not tested.
+Then undo the trigger (fix the file, restore the config or delete the module) and save: on the PR the server recovers. A save that does not fix the cause was not tested. Stop the dev server with Ctrl+C before the next scenario.
 
 **3. The process does not exit after `server.stop()`.** Run `bun repro.ts` in a real terminal.
 
