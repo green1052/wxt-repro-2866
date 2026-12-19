@@ -1,0 +1,14 @@
+{
+  "name": "wxt-repro-2866",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wxt"
+  },
+  "devDependencies": {
+    "vite": "^8.1.5",
+    "web-ext": "^10.5.0",
+    "wxt": "0.21.5"
+  }
+}
